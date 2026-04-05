@@ -211,6 +211,50 @@ self.calendar_widget = tkcalendar.Calendar(
 
 本项目使用 MIT 许可证。详见 [LICENSE](LICENSE) 文件。
 
+## 部署到GitHub
+
+### 方法1: 使用脚本（推荐）
+
+1. **Windows用户**：双击 [push_to_github.bat](push_to_github.bat)
+2. **Linux/Mac用户**：运行 `bash push_to_github.sh`
+
+按照脚本提示操作：
+- 在GitHub上创建新仓库
+- 添加远程仓库URL
+- 推送代码
+
+### 方法2: 手动部署
+
+1. **初始化Git仓库**（已完成）
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   ```
+
+2. **创建GitHub仓库**
+   - 访问 https://github.com/new
+   - 输入仓库名称（如 `calendar-reminder`）
+   - 不要初始化README、.gitignore或许可证（因为本地已有）
+
+3. **添加远程仓库并推送**
+   ```bash
+   git remote add origin https://github.com/你的用户名/仓库名.git
+   git push -u origin master
+   ```
+
+### 方法3: 使用GitHub CLI
+
+1. **安装GitHub CLI**: https://cli.github.com/
+2. **登录GitHub**
+   ```bash
+   gh auth login
+   ```
+3. **创建并推送仓库**
+   ```bash
+   gh repo create calendar-reminder --public --source=. --remote=origin --push
+   ```
+
 ## 贡献
 
 欢迎提交Issue和Pull Request！
