@@ -37,10 +37,8 @@ ehthumbs.db
 Thumbs.db
 
 # 项目特定
+todos.json
 todos.json.backup
 *.log
 temp/
 tmp/
-
-# 数据备份（可根据需要取消注释）
-# !todos.json
